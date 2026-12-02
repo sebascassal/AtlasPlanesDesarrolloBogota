@@ -1,5 +1,5 @@
 /* Atlas comparado de Planes de Desarrollo de Bogotá: service worker */
-const VERSION = 'atlas-v20';
+const VERSION = 'atlas-v21';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png'];
 const FONTS = 'atlas-fonts';
 
